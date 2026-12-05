@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lakesregionnhseptic.com/sitemap.xml
